@@ -13,11 +13,19 @@
   "project": {
     "version": "1.0.0",
     "restore": {
+<<<<<<< HEAD
       "projectUniqueName": "E:\\projects\\C#\\glitch\\glitch.csproj",
       "projectName": "glitch",
       "projectPath": "E:\\projects\\C#\\glitch\\glitch.csproj",
       "packagesPath": "C:\\Users\\Арсений.Computer\\.nuget\\packages\\",
       "outputPath": "E:\\projects\\C#\\glitch\\obj\\",
+=======
+      "projectUniqueName": "E:\\projects\\projects.csproj",
+      "projectName": "projects",
+      "projectPath": "E:\\projects\\projects.csproj",
+      "packagesPath": "C:\\Users\\Арсений.Computer\\.nuget\\packages\\",
+      "outputPath": "E:\\projects\\obj\\",
+>>>>>>> 1abed43c760099a14ed175fb4f2b8da6ff295e7b
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Арсений.Computer\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -44,7 +52,11 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
+<<<<<<< HEAD
       "SdkAnalysisLevel": "10.0.100"
+=======
+      "SdkAnalysisLevel": "9.0.300"
+>>>>>>> 1abed43c760099a14ed175fb4f2b8da6ff295e7b
     },
     "frameworks": {
       "net9.0": {
@@ -60,6 +72,7 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
+<<<<<<< HEAD
         "downloadDependencies": [
           {
             "name": "Microsoft.AspNetCore.App.Ref",
@@ -78,12 +91,18 @@
             "version": "[9.0.13, 9.0.13]"
           }
         ],
+=======
+>>>>>>> 1abed43c760099a14ed175fb4f2b8da6ff295e7b
         "frameworkReferences": {
           "Microsoft.NETCore.App": {
             "privateAssets": "all"
           }
         },
+<<<<<<< HEAD
         "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json"
+=======
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+>>>>>>> 1abed43c760099a14ed175fb4f2b8da6ff295e7b
       }
     }
   }
