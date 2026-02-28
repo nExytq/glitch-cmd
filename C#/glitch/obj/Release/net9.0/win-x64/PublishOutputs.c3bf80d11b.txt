@@ -1,0 +1,2 @@
+E:\projects\C#\glitch\bin\Release\net9.0\win-x64\publish\glitch.pdb
+E:\projects\C#\glitch\bin\Release\net9.0\win-x64\publish\glitch.exe

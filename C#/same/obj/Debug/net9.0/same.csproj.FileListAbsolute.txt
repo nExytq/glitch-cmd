@@ -1,0 +1,14 @@
+E:\projects\c#\same\bin\Debug\net9.0\same.exe
+E:\projects\c#\same\bin\Debug\net9.0\same.deps.json
+E:\projects\c#\same\bin\Debug\net9.0\same.runtimeconfig.json
+E:\projects\c#\same\bin\Debug\net9.0\same.dll
+E:\projects\c#\same\bin\Debug\net9.0\same.pdb
+E:\projects\c#\same\obj\Debug\net9.0\same.GeneratedMSBuildEditorConfig.editorconfig
+E:\projects\c#\same\obj\Debug\net9.0\same.AssemblyInfoInputs.cache
+E:\projects\c#\same\obj\Debug\net9.0\same.AssemblyInfo.cs
+E:\projects\c#\same\obj\Debug\net9.0\same.csproj.CoreCompileInputs.cache
+E:\projects\c#\same\obj\Debug\net9.0\same.dll
+E:\projects\c#\same\obj\Debug\net9.0\refint\same.dll
+E:\projects\c#\same\obj\Debug\net9.0\same.pdb
+E:\projects\c#\same\obj\Debug\net9.0\same.genruntimeconfig.cache
+E:\projects\c#\same\obj\Debug\net9.0\ref\same.dll

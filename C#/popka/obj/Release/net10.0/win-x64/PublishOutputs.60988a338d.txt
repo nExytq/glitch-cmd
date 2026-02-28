@@ -1,0 +1,2 @@
+E:\projects\C#\popka\bin\Release\net10.0\win-x64\publish\popka.pdb
+E:\projects\C#\popka\bin\Release\net10.0\win-x64\publish\popka.exe

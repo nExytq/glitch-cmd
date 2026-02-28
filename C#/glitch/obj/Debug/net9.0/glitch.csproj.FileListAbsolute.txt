@@ -1,0 +1,14 @@
+E:\projects\C#\glitch\bin\Debug\net9.0\glitch.exe
+E:\projects\C#\glitch\bin\Debug\net9.0\glitch.deps.json
+E:\projects\C#\glitch\bin\Debug\net9.0\glitch.runtimeconfig.json
+E:\projects\C#\glitch\bin\Debug\net9.0\glitch.dll
+E:\projects\C#\glitch\bin\Debug\net9.0\glitch.pdb
+E:\projects\C#\glitch\obj\Debug\net9.0\glitch.GeneratedMSBuildEditorConfig.editorconfig
+E:\projects\C#\glitch\obj\Debug\net9.0\glitch.AssemblyInfoInputs.cache
+E:\projects\C#\glitch\obj\Debug\net9.0\glitch.AssemblyInfo.cs
+E:\projects\C#\glitch\obj\Debug\net9.0\glitch.csproj.CoreCompileInputs.cache
+E:\projects\C#\glitch\obj\Debug\net9.0\glitch.dll
+E:\projects\C#\glitch\obj\Debug\net9.0\refint\glitch.dll
+E:\projects\C#\glitch\obj\Debug\net9.0\glitch.pdb
+E:\projects\C#\glitch\obj\Debug\net9.0\glitch.genruntimeconfig.cache
+E:\projects\C#\glitch\obj\Debug\net9.0\ref\glitch.dll

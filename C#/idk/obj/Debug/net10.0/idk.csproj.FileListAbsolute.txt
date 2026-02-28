@@ -1,0 +1,14 @@
+E:\projects\C#\idk\obj\Debug\net10.0\idk.GeneratedMSBuildEditorConfig.editorconfig
+E:\projects\C#\idk\obj\Debug\net10.0\idk.AssemblyInfoInputs.cache
+E:\projects\C#\idk\obj\Debug\net10.0\idk.AssemblyInfo.cs
+E:\projects\C#\idk\obj\Debug\net10.0\idk.csproj.CoreCompileInputs.cache
+E:\projects\C#\idk\bin\Debug\net10.0\idk.exe
+E:\projects\C#\idk\bin\Debug\net10.0\idk.deps.json
+E:\projects\C#\idk\bin\Debug\net10.0\idk.runtimeconfig.json
+E:\projects\C#\idk\bin\Debug\net10.0\idk.dll
+E:\projects\C#\idk\bin\Debug\net10.0\idk.pdb
+E:\projects\C#\idk\obj\Debug\net10.0\idk.dll
+E:\projects\C#\idk\obj\Debug\net10.0\refint\idk.dll
+E:\projects\C#\idk\obj\Debug\net10.0\idk.pdb
+E:\projects\C#\idk\obj\Debug\net10.0\idk.genruntimeconfig.cache
+E:\projects\C#\idk\obj\Debug\net10.0\ref\idk.dll
